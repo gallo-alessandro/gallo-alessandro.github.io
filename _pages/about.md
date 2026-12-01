@@ -2,33 +2,36 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: PhD student in Electrical Engineering · <a href='https://www.uniroma1.it/en'>Sapienza University of Rome</a>
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: prof_pic.jpg # replace assets/img/prof_pic.jpg with your photo (keep the same file name)
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>Dept. Electrical and Energy Engineering (DIEE)</p>
+    <p>Sapienza University of Rome, Rome, Italy</p>
+    <p>Via delle Sette Sale 12/b</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: true # lists papers marked selected={true} in _bibliography/papers.bib
+social: true # shows the icons defined in _data/socials.yml
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false # set to true and add files to _news/ to show a news list
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false # no blog on this site
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a control systems engineer by training and a first-year PhD student in Electrical Engineering at Sapienza University of Rome, supervised by
+Prof. Alberto Geri and Prof. Marco Maccioni.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+My research is about the **optimal operation of distribution grids**, on both the electrical and the economic side. I work closely with
+**Areti**, the distribution system operator (DSO) of Rome, which runs a local flexibility market in industrial operation. The questions that drive my research are:
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+- The grid is a **cyber-physical system**, so, how does a component fault or a malicious agent damage both the grid and the market structure? How large is their impact and how can we quantify it? 
+- Does the current market design treat a **heavily heterogeneous set of participants** fairly? Moreover, are the grid and the underlying market resilient?
+
+I approach these questions with tools from **convex optimization**, **systems and control theory** and **electrical engineering**.
+
+Before the PhD I received an M.Sc. degree in Intelligent Systems Engineering with academic honors from Campus Bio-Medico University of Rome. My thesis was carried out in the Division of Systems and Control of Uppsala University and I was supervised by Prof. Gabriele Oliva and Prof. André M. H. Teixeira. 
