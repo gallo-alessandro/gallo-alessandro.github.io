@@ -5,17 +5,17 @@ Built with [al-folio](https://github.com/alshedivat/al-folio) (Jekyll). The temp
 
 ## Where each part of the site lives
 
-| What you want to change                          | File to edit                                                         |
-| ------------------------------------------------ | -------------------------------------------------------------------- |
-| Bio text, subtitle, address under the photo      | [`_pages/about.md`](_pages/about.md)                                 |
-| Photo                                            | replace `assets/img/prof_pic.jpg` (keep the file name)               |
-| Icons at the bottom (email, LinkedIn, GitHub, …) | [`_data/socials.yml`](_data/socials.yml)                             |
-| Publications page                                | [`_bibliography/papers.bib`](_bibliography/papers.bib) (BibTeX)      |
-| Papers listed on the home page                   | add `selected = {true}` to the entry in `papers.bib`                 |
-| CV page                                          | [`_data/cv.yml`](_data/cv.yml)                                       |
+| What you want to change                          | File to edit                                                                                                    |
+| ------------------------------------------------ | --------------------------------------------------------------------------------------------------------------- |
+| Bio text, subtitle, address under the photo      | [`_pages/about.md`](_pages/about.md)                                                                            |
+| Photo                                            | replace `assets/img/prof_pic.jpg` (keep the file name)                                                          |
+| Icons at the bottom (email, LinkedIn, GitHub, …) | [`_data/socials.yml`](_data/socials.yml)                                                                        |
+| Publications page                                | [`_bibliography/papers.bib`](_bibliography/papers.bib) (BibTeX)                                                 |
+| Papers listed on the home page                   | add `selected = {true}` to the entry in `papers.bib`                                                            |
+| CV page                                          | [`_data/cv.yml`](_data/cv.yml)                                                                                  |
 | CV PDF (download button, currently disabled)     | put the PDF in `assets/pdf/` and add `cv_pdf: /assets/pdf/<file>.pdf` to `_pages/cv.md` and `_data/socials.yml` |
-| Name, site description, favicon, global options  | [`_config.yml`](_config.yml) (top section)                           |
-| Menu order of pages                              | `nav_order:` at the top of each file in [`_pages/`](_pages/)         |
+| Name, site description, favicon, global options  | [`_config.yml`](_config.yml) (top section)                                                                      |
+| Menu order of pages                              | `nav_order:` at the top of each file in [`_pages/`](_pages/)                                                    |
 
 Rules of thumb:
 
